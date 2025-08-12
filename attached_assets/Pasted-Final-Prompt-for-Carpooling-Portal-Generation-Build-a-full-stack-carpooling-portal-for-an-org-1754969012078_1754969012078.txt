@@ -1,0 +1,67 @@
+Final Prompt for Carpooling Portal Generation
+
+> **Build a full-stack carpooling portal for an organization named “TD”.**
+>
+> ###  User Roles:
+>
+> * **Driver**: Can offer rides by scheduling trips with origin, destination, date, time, and seat availability.
+> * **Rider**: Can search for trips, book available rides, cancel bookings.
+> * **Admin**: Can manage users, view all trips, and moderate or remove inappropriate content.
+>
+> ###  Key Features (MVP):
+>
+> 1. **Trip Scheduler & Search**
+>
+>    * Drivers can post ride offers with full trip details.
+>    * Riders can search for trips by date, location, and preferred arrival time at office.
+> 2. **Smart Route & Schedule Suggestions**
+>
+>    * Recommend best rides to riders based on earliest arrival near office, ride availability, and proximity.
+> 3. **Booking Window**
+>
+>    * Allow ride bookings up to 2 weeks in advance.
+>    * Optional ride approval or auto-acceptance by driver.
+> 4. **User Dashboards**
+>
+>    * Separate views for drivers and riders showing upcoming trips, history, and actions.
+> 5. **Authentication**
+>
+>    * Login/signup using organizational email (TD.com).
+>    * Session handling and protected routes.
+> 6. **Admin Panel**
+>
+>    * View/manage all trips and users.
+>    * Remove or edit trips, block users if needed.
+> 7. **Design & Branding**
+>
+>    * Company Name: **TD**
+>    * **Theme Colors**:
+>
+>      * Primary: Light Green (`#C8E6C9`)
+>      * Accent: White (`#FFFFFF`)
+>      * Secondary: Light Grey (`#F5F5F5`)
+>      * Minimal use of Black (`#000000`) for outlines/text only
+>    * **Visual Style**: Minimalistic + modern + slightly glossy look
+>    * **Animations**: Smooth 60fps transitions (use Framer Motion or CSS transitions) — but no performance compromise.
+>
+> ### Technical Requirements:
+>
+> * **Frontend**: React with Tailwind CSS for styling
+> * **Backend**: Node.js with Express or Next.js API routes
+> * **Database**: PostgreSQL or MongoDB
+> * **Auth**: NextAuth.js or Auth.js with email/password login
+> * **Deployment**: Vercel (fully optimized for performance)
+>
+> ### Architecture:
+>
+> * Modular codebase with reusable components
+> * Scalable for future features like:
+>
+>   * Ride tracking (real-time GPS)
+>   * Weekly recurring rides
+>   * Feedback system (ratings)
+>   * Chat system between drivers and riders
+>   * Mobile app support later
+>
+> Design the system to be **snappy, clean, and optimized**, with **accessible UI** and **high performance**. Avoid bloated components or overuse of animations.
+
